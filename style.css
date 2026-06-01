@@ -1,0 +1,323 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+nav {
+display: flex;
+background-color: rgb(254, 254, 254);
+height: 5.5em;
+padding: 10px 5%;
+align-items: center;
+justify-content: space-between;
+position: sticky;
+top: 0;
+}
+
+nav a img{
+    border-radius: 100%;
+    width: 5rem;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 3em;
+
+}
+nav ul li a {
+    text-decoration: none;
+    font-family: sans;
+    font-size: 1.8em;
+    color: rgb(2, 18, 2);
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: #0e9510;
+    text-decoration: underline;
+}
+.section-1{
+    display: flex;
+    background-color: rgb(255, 235, 205);
+    height: 350px;
+    gap: 500px;
+    padding: 12px 2em;
+
+}
+.section-1 div img{
+    width: 20em;
+    flex: 1;
+    width: 100%;
+    height: 100%;
+}
+.welcome{
+    display: flex;
+    flex-direction: column;
+    row-gap: 1em;
+}
+.section-1 div h3{
+    font-family:  sans-serif;
+    font-size: 1.5rem;
+    font-weight: 6em;
+    margin-top: 15px;
+    
+}
+.section-1 div h2{
+    color: #0e8510;
+    font-size: 3.2em;
+
+}
+.join-now{
+    border-radius: 30px;
+    background-color: transparent;
+    height: 40px;
+    width: 100px;
+    border: 2px solid green;
+    
+}
+.join-now:hover{
+    background-color: #0e8510;
+    text-decoration: underline;
+}
+#shop{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 0.7em;
+    margin-top: 16px;
+}
+main{
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    border-radius: 1em;
+    padding-top: 110px;
+    height: 420px;
+    width: 100%;
+}
+main div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #022b03;
+    border-radius: 10px;
+    width: 25%;
+}
+main div img{
+height:200px;
+margin-top: -100px;
+}
+main div h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 30px;
+    
+}
+main div button{
+    background-color: transparent;
+    border: 3px solid white;
+    color: whitesmoke;
+    padding: 10px 0.8em;
+    border-radius: 10px;
+    margin-top: 24px;
+    
+}
+main div button:hover {
+    background-color: #0e8510;
+}
+main div p{
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 12px;
+}
+#get-now{
+    display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+    align-items: center;
+    column-gap: 1em;
+    width: 98%;
+}
+#get-now h4{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1em;
+}
+#get-now h2{
+    font-family: sans-serif;
+    font-size: 2.5em;
+    color: #0e8510;
+    margin-bottom: 1em;
+    text-align: center;
+}
+#get-now .parent{
+    display: flex;
+   justify-content: center;
+   column-gap: 15px;
+}
+#get-now .parent img{
+    margin-left: 4em;
+    height: 280px;
+}
+#get-now .child h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    padding: 16px;
+}
+#get-now .child p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0;
+}
+#get-now .child button{
+     background-color: transparent;
+    border: 3px solid black;
+    color: black;
+    padding: 10px 0.8em;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+#get-now .child button:hover {
+    background-color: #0e9510;
+}
+.app{
+   display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+    align-items: center;
+    column-gap: 1em;
+    width: 98%; 
+}
+.app h5{
+      font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1em;
+}
+.app h2{
+      font-family: sans-serif;
+    font-size: 2.5em;
+    color: #0e8510;
+    margin-bottom: 1em;
+    text-align: center;
+}
+.app .routine{
+    display: flex;
+   justify-content: center;
+   column-gap: 15px;
+}
+.app .routine .phone{
+    margin-right: 1em;
+}
+.app .routine .fall{
+    margin-left: 16px;
+}
+.app .routine .fall h4{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    padding: 16px;
+}
+.app .routine .fall p{
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0;
+}
+.app .routine .fall button{
+    background-color: transparent;
+    border: 3px solid black;
+    color: black;
+    padding: 10px 0.8em;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.app .routine .fall button:hover {
+    background-color: #0e9510;
+}
+.section-4{
+    display: flex;
+    background-color: rgb(255, 235, 205);
+    height: 350px;
+    gap: 2.5em;
+    padding: 5em 7em;
+    margin-top: 5em;
+}
+.section-4 div{
+   display: flex;
+   justify-content: center;
+   column-gap: 15px;
+   flex-direction: column;
+}
+.section-4 div h3{
+    text-align: center;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.section-4 div p{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0; 
+}
+.section-4 div button{
+    background-color: transparent;
+    border: 3px solid black;
+    color: black;
+    padding: 10px 0.8em;
+    border-radius: 10px;
+    margin-top: 8px;
+    width: 100px;
+}
+.section-4 div button:hover {
+    background-color: #0e9510;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em 0;
+    margin: 0 4em;
+}
+footer #footer ul li a img{
+    margin: 0;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer ul li a img{
+    border-radius: 100%;
+    width: 40px;
+    transition: all .3s ease-in-out;
+}
+footer ul li a img:hover {
+    color: beige;
+}
+footer div ul{
+    list-style: none;
+    display: inline-flex;
+    justify-content: center;
+    gap: 30px;
+}
+footer div ul li a{
+    text-decoration: none;
+     color: rgba(0,0,0,0.518);
+}
+footer .lists{
+    display: flex;
+    gap: 2.5em;
+    justify-content: center;
+    padding-right: 16px;
+    padding: 6px 0;
+}
+
+footer #copyright {
+      color: rgba(0,0,0,0.518);
+      padding: 10px;
+}
+
+@media (max-width: 576px) {
+
+}
