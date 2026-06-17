@@ -47,9 +47,8 @@ nav ul li a:hover{
 
 }
 .section-1 div img{
-    width: 20em;
+    width: 30em;
     flex: 1;
-    width: 100%;
     height: 100%;
 }
 .welcome{
@@ -92,7 +91,6 @@ main{
     display: flex;
     justify-content: center;
     gap: 2em;
-    border-radius: 1em;
     padding-top: 110px;
     height: 420px;
     width: 100%;
@@ -141,8 +139,8 @@ main div p{
     flex-direction: column;
     margin-top: 150px;
     align-items: center;
-    column-gap: 1em;
-    width: 98%;
+    column-gap: 10px;
+    width: 100%;
 }
 #get-now h4{
     font-size: large;
@@ -162,7 +160,7 @@ main div p{
    column-gap: 15px;
 }
 #get-now .parent img{
-    margin-left: 4em;
+    margin-left: 1em;
     height: 280px;
 }
 #get-now .child h3{
@@ -191,7 +189,7 @@ main div p{
     margin-top: 150px;
     align-items: center;
     column-gap: 1em;
-    width: 98%; 
+    width: 100%; 
 }
 .app h5{
       font-size: large;
@@ -205,27 +203,27 @@ main div p{
     margin-bottom: 1em;
     text-align: center;
 }
-.app .routine{
+.routine{
     display: flex;
-   justify-content: center;
-   column-gap: 15px;
+    justify-content: center;
+    column-gap: 15px;
 }
-.app .routine .phone{
+.phone{
     margin-right: 1em;
 }
-.app .routine .fall{
+.fall{
     margin-left: 16px;
 }
-.app .routine .fall h4{
+.fall h4{
      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 24px;
     padding: 16px;
 }
-.app .routine .fall p{
+.fall p{
       font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     padding: 1em 0;
 }
-.app .routine .fall button{
+.fall button{
     background-color: transparent;
     border: 3px solid black;
     color: black;
@@ -233,7 +231,7 @@ main div p{
     border-radius: 10px;
     margin-top: 8px;
 }
-.app .routine .fall button:hover {
+.fall button:hover {
     background-color: #0e9510;
 }
 .section-4{
@@ -241,7 +239,7 @@ main div p{
     background-color: rgb(255, 235, 205);
     height: 350px;
     gap: 2.5em;
-    padding: 5em 7em;
+    padding: 4em 5em;
     margin-top: 5em;
 }
 .section-4 div{
@@ -317,7 +315,90 @@ footer #copyright {
       color: rgba(0,0,0,0.518);
       padding: 10px;
 }
+.hamburger{
+    width: 1%;
+    display: none;
+}
 
-@media (max-width: 576px) {
+@media (max-width: 578px) {
+    nav ul{
+    display: none;
+  }  
+  .hamburger{
+    display: block;
+    width: 32px;
+  }
+  .section-1{
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    height: 510px;
+    justify-content: center;
+    padding: 0 1em;
+    width: 100%;
 
+    
+  }
+  .section-1 div img{
+    width: 250px;
+    
+  }
+  main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1300px;
+    width: 100%;
+    gap: 7em;
+  }
+  main div{
+    width: 350px;
+    height: 300px;
+  }
+  #get-now{
+    margin-top: 70px;
+    align-items: center;
+  }
+   #get-now .parent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   }
+    #get-now .child{
+        margin: 10px;
+    }
+     #get-now div img{
+        width: 530px;
+        height: 250px;
+        margin-left: 10px;
+     }
+     .app{
+        display: flex;
+        align-items: center;
+        margin-top: 100px;
+     }
+     .routine{
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+     }
+     .fall{
+        padding: 10px;
+     }
+     .phone{
+        width: 500px;
+
+     }
+     .section-4{
+        display: flex;
+        flex-direction: column-reverse;
+        height: 600px;
+        padding: 1em;
+        
+     }
+     .section-4 img{
+        height: 280px;
+     }
+     
+  
 }
