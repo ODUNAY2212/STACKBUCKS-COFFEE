@@ -1,32 +1,36 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: sans-serif;
 }
+
 nav {
-display: flex;
-background-color: rgb(254, 254, 254);
-height: 5.5em;
-padding: 10px 5%;
-align-items: center;
-justify-content: space-between;
-position: sticky;
-top: 0;
+    display: flex;
+    background-color: rgb(254, 254, 254);
+    height: 5.5em;
+    padding: 10px 5%;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
 }
 
-nav a img{
+nav a img {
     border-radius: 100%;
     width: 5rem;
 }
+
 nav ul {
     display: flex;
     list-style: none;
     gap: 3em;
 
 }
+
 nav ul li a {
     text-decoration: none;
     font-family: sans;
@@ -34,11 +38,13 @@ nav ul li a {
     color: rgb(2, 18, 2);
     font-weight: bold;
 }
-nav ul li a:hover{
+
+nav ul li a:hover {
     color: #0e9510;
     text-decoration: underline;
 }
-.section-1{
+
+.section-1 {
     display: flex;
     background-color: rgb(255, 235, 205);
     height: 350px;
@@ -46,48 +52,56 @@ nav ul li a:hover{
     padding: 12px 2em;
 
 }
-.section-1 div img{
+
+.section-1 div img {
     width: 30em;
     flex: 1;
     height: 100%;
 }
-.welcome{
+
+.welcome {
     display: flex;
     flex-direction: column;
     row-gap: 1em;
 }
-.section-1 div h3{
-    font-family:  sans-serif;
+
+.section-1 div h3 {
+    font-family: sans-serif;
     font-size: 1.5rem;
     font-weight: 6em;
     margin-top: 15px;
-    
+
 }
-.section-1 div h2{
+
+.section-1 div h2 {
     color: #0e8510;
     font-size: 3.2em;
 
 }
-.join-now{
+
+.join-now {
     border-radius: 30px;
     background-color: transparent;
     height: 40px;
     width: 100px;
     border: 2px solid green;
-    
+
 }
-.join-now:hover{
+
+.join-now:hover {
     background-color: #0e8510;
     text-decoration: underline;
 }
-#shop{
+
+#shop {
     display: flex;
     flex-direction: column;
     align-items: center;
     row-gap: 0.7em;
     margin-top: 16px;
 }
-main{
+
+main {
     display: flex;
     justify-content: center;
     gap: 2em;
@@ -95,7 +109,8 @@ main{
     height: 420px;
     width: 100%;
 }
-main div{
+
+main div {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -103,38 +118,44 @@ main div{
     border-radius: 10px;
     width: 25%;
 }
-main div img{
-height:200px;
-margin-top: -100px;
+
+main div img {
+    height: 200px;
+    margin-top: -100px;
 }
-main div h3{
+
+main div h3 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: white;
     font-size: 20px;
     text-align: center;
     padding-top: 30px;
-    
+
 }
-main div button{
+
+main div button {
     background-color: transparent;
     border: 3px solid white;
     color: whitesmoke;
     padding: 10px 0.8em;
     border-radius: 10px;
     margin-top: 24px;
-    
+
 }
+
 main div button:hover {
     background-color: #0e8510;
 }
-main div p{
+
+main div p {
     color: white;
     font-family: cursive;
     font-size: 18px;
     text-align: center;
     padding-top: 12px;
 }
-#get-now{
+
+#get-now {
     display: flex;
     flex-direction: column;
     margin-top: 150px;
@@ -142,88 +163,44 @@ main div p{
     column-gap: 10px;
     width: 100%;
 }
-#get-now h4{
+
+#get-now h4 {
     font-size: large;
     font-family: Arial, Helvetica, sans-serif;
     margin-bottom: 1em;
 }
-#get-now h2{
+
+#get-now h2 {
     font-family: sans-serif;
     font-size: 2.5em;
     color: #0e8510;
     margin-bottom: 1em;
     text-align: center;
 }
-#get-now .parent{
-    display: flex;
-   justify-content: center;
-   column-gap: 15px;
-}
-#get-now .parent img{
-    margin-left: 1em;
-    height: 280px;
-}
-#get-now .child h3{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 24px;
-    padding: 16px;
-}
-#get-now .child p{
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    padding: 1em 0;
-}
-#get-now .child button{
-     background-color: transparent;
-    border: 3px solid black;
-    color: black;
-    padding: 10px 0.8em;
-    border-radius: 10px;
-    margin-top: 8px;
-}
-#get-now .child button:hover {
-    background-color: #0e9510;
-}
-.app{
-   display: flex;
-    flex-direction: column;
-    margin-top: 150px;
-    align-items: center;
-    column-gap: 1em;
-    width: 100%; 
-}
-.app h5{
-      font-size: large;
-    font-family: Arial, Helvetica, sans-serif;
-    margin-bottom: 1em;
-}
-.app h2{
-      font-family: sans-serif;
-    font-size: 2.5em;
-    color: #0e8510;
-    margin-bottom: 1em;
-    text-align: center;
-}
-.routine{
+
+#get-now .parent {
     display: flex;
     justify-content: center;
     column-gap: 15px;
 }
-.phone{
-    margin-right: 1em;
+
+#get-now .parent img {
+    margin-left: 1em;
+    height: 280px;
 }
-.fall{
-    margin-left: 16px;
-}
-.fall h4{
-     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+#get-now .child h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 24px;
     padding: 16px;
 }
-.fall p{
-      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+#get-now .child p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     padding: 1em 0;
 }
-.fall button{
+
+#get-now .child button {
     background-color: transparent;
     border: 3px solid black;
     color: black;
@@ -231,10 +208,73 @@ main div p{
     border-radius: 10px;
     margin-top: 8px;
 }
+
+#get-now .child button:hover {
+    background-color: #0e9510;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+    align-items: center;
+    column-gap: 1em;
+    width: 100%;
+}
+
+.app h5 {
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1em;
+}
+
+.app h2 {
+    font-family: sans-serif;
+    font-size: 2.5em;
+    color: #0e8510;
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.routine {
+    display: flex;
+    justify-content: center;
+    column-gap: 15px;
+}
+
+.phone {
+    margin-right: 1em;
+}
+
+.fall {
+    margin-left: 16px;
+}
+
+.fall h4 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    padding: 16px;
+}
+
+.fall p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0;
+}
+
+.fall button {
+    background-color: transparent;
+    border: 3px solid black;
+    color: black;
+    padding: 10px 0.8em;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
 .fall button:hover {
     background-color: #0e9510;
 }
-.section-4{
+
+.section-4 {
     display: flex;
     background-color: rgb(255, 235, 205);
     height: 350px;
@@ -242,22 +282,26 @@ main div p{
     padding: 4em 5em;
     margin-top: 5em;
 }
-.section-4 div{
-   display: flex;
-   justify-content: center;
-   column-gap: 15px;
-   flex-direction: column;
+
+.section-4 div {
+    display: flex;
+    justify-content: center;
+    column-gap: 15px;
+    flex-direction: column;
 }
-.section-4 div h3{
+
+.section-4 div h3 {
     text-align: center;
     font-size: 24px;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-.section-4 div p{
-     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    padding: 1em 0; 
+
+.section-4 div p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0;
 }
-.section-4 div button{
+
+.section-4 div button {
     background-color: transparent;
     border: 3px solid black;
     color: black;
@@ -266,18 +310,20 @@ main div p{
     margin-top: 8px;
     width: 100px;
 }
+
 .section-4 div button:hover {
     background-color: #0e9510;
 }
 
-footer{
+footer {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 2em 0;
     margin: 0 4em;
 }
-footer #footer ul li a img{
+
+footer #footer ul li a img {
     margin: 0;
     padding: 2px;
     display: flex;
@@ -285,25 +331,29 @@ footer #footer ul li a img{
     align-items: center;
 }
 
-footer ul li a img{
+footer ul li a img {
     border-radius: 100%;
     width: 40px;
     transition: all .3s ease-in-out;
 }
+
 footer ul li a img:hover {
     color: beige;
 }
-footer div ul{
+
+footer div ul {
     list-style: none;
     display: inline-flex;
     justify-content: center;
     gap: 30px;
 }
-footer div ul li a{
+
+footer div ul li a {
     text-decoration: none;
-     color: rgba(0,0,0,0.518);
+    color: rgba(0, 0, 0, 0.518);
 }
-footer .lists{
+
+footer .lists {
     display: flex;
     gap: 2.5em;
     justify-content: center;
@@ -312,93 +362,241 @@ footer .lists{
 }
 
 footer #copyright {
-      color: rgba(0,0,0,0.518);
-      padding: 10px;
+    color: rgba(0, 0, 0, 0.518);
+    padding: 10px;
 }
-.hamburger{
+
+.hamburger {
     width: 1%;
     display: none;
 }
 
-@media (max-width: 578px) {
-    nav ul{
-    display: none;
-  }  
-  .hamburger{
-    display: block;
-    width: 32px;
-  }
-  .section-1{
-    display: flex;
-    flex-direction: column-reverse;
-    gap: 10px;
-    height: 510px;
-    justify-content: center;
-    padding: 0 1em;
-    width: 100%;
-
-    
-  }
-  .section-1 div img{
-    width: 250px;
-    
-  }
-  main{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    height: 1300px;
-    width: 100%;
-    gap: 7em;
-  }
-  main div{
-    width: 350px;
-    height: 300px;
-  }
-  #get-now{
-    margin-top: 70px;
-    align-items: center;
-  }
-   #get-now .parent{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-   }
-    #get-now .child{
-        margin: 10px;
+@media (max-width: 1024px) {
+    nav ul {
+        gap: 1.5em;
     }
-     #get-now div img{
-        width: 530px;
-        height: 250px;
-        margin-left: 10px;
-     }
-     .app{
-        display: flex;
+    nav ul li a {
+        font-size: 1.3em;
+    }
+    .section-1 {
+        gap: 2em;
+        padding: 12px 1.5em;
+    }
+    .section-1 div img {
+        width: 22em;
+    }
+    main {
+        height: auto;
+        padding-top: 80px;
+        padding-bottom: 40px;
+        gap: 1.5em;
+    }
+    main div {
+        width: 30%;
+    }
+    #get-now {
+        margin-top: 80px;
+    }
+    #get-now .parent {
         align-items: center;
-        margin-top: 100px;
-     }
-     .routine{
-        display: flex;
-        flex-direction: column;
-        margin: 10px;
-     }
-     .fall{
-        padding: 10px;
-     }
-     .phone{
-        width: 500px;
+        padding: 0 2em;
+    }
+    #get-now .parent img {
+        width: 45%;
+        height: auto;
+        margin-left: 0;
+    }
+    #get-now .child {
+        width: 50%;
+    }
+    .app {
+        margin-top: 80px;
+    }
+    .routine {
+        align-items: center;
+        padding: 0 2em;
+    }
+    .phone {
+        width: 45%;
+        margin-right: 0;
+    }
+    .phone img {
+        width: 100%;
+        height: auto;
+    }
+    .fall {
+        width: 50%;
+        margin-left: 0;
+    }
+    .section-4 {
+        height: auto;
+        padding: 2em 3em;
+        margin-top: 3em;
+        align-items: center;
+    }
+    .section-4 img {
+        width: 45%;
+        height: auto;
+    }
+    .section-4 div {
+        width: 50%;
+    }
+}
 
-     }
-     .section-4{
-        display: flex;
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+    }
+    .hamburger {
+        display: block;
+        width: 32px;
+        cursor: pointer;
+    }
+    .hamburger span img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .section-1 {
         flex-direction: column-reverse;
-        height: 600px;
-        padding: 1em;
-        
-     }
-     .section-4 img{
-        height: 280px;
-     }
-     
-  
+        height: auto;
+        gap: 1.5em;
+        padding: 2em 1.5em;
+        text-align: center;
+    }
+    .section-1 div img {
+        width: 280px;
+        height: auto;
+        margin: 0 auto;
+    }
+    .welcome {
+        row-gap: 0.8em;
+        align-items: center;
+    }
+    .section-1 div h3 {
+        margin-top: 0;
+    }
+    main {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        gap: 7em;
+        padding-top: 100px;
+        padding-bottom: 20px;
+    }
+    main div {
+        width: 70%;
+        max-width: 320px;
+        height: auto;
+        padding-bottom: 1.5em;
+    }
+    #get-now {
+        margin-top: 60px;
+    }
+    #get-now .parent {
+        flex-direction: column;
+        gap: 1.5em;
+        padding: 0 1.5em;
+    }
+    #get-now .parent img {
+        width: 80%;
+        max-width: 450px;
+        height: auto;
+        margin-left: 0;
+    }
+    #get-now .child {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+    #get-now .child button {
+        margin-top: 12px;
+    }
+    .app {
+        margin-top: 60px;
+    }
+    .routine {
+        flex-direction: column-reverse;
+        gap: 1.5em;
+        padding: 0 1.5em;
+    }
+    .phone {
+        width: 80%;
+        max-width: 400px;
+        margin-right: 0;
+    }
+    .phone img {
+        width: 100%;
+        height: auto;
+    }
+    .fall {
+        width: 100%;
+        text-align: center;
+        margin-left: 0;
+        padding: 0;
+    }
+    .fall button {
+        margin-top: 12px;
+    }
+    .section-4 {
+        flex-direction: column-reverse;
+        height: auto;
+        padding: 2em 1.5em;
+        margin-top: 3em;
+        gap: 2em;
+    }
+    .section-4 img {
+        width: 80%;
+        max-width: 400px;
+        height: auto;
+    }
+    .section-4 div {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+    footer {
+        margin: 0 2em;
+    }
+    footer .lists {
+        gap: 1.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 10px 4%;
+    }
+    nav a img {
+        width: 4rem;
+    }
+    .section-1 div h2 {
+        font-size: 2.5em;
+    }
+    .section-1 div img {
+        width: 220px;
+    }
+    main div {
+        width: 90%;
+    }
+    #get-now h2 {
+        font-size: 2em;
+    }
+    #get-now .parent img {
+        width: 100%;
+    }
+    .app h2 {
+        font-size: 2em;
+    }
+    .phone {
+        width: 100%;
+    }
+    .section-4 img {
+        width: 100%;
+    }
+    footer .lists {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8em;
+    }
 }
